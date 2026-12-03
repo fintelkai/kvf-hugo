@@ -26,9 +26,9 @@ Body is plain markdown; `markup.goldmark.renderer.unsafe = true` is on, so raw H
 
 ## Pushing
 
-Never `git push` without an explicit ask in the current turn — the `~/Documents/CLAUDE.md` rule, in full force here. Stage and commit freely; the push is a separate, asked-for step.
+Pushing follows the commit-and-push rule in `~/Documents/CLAUDE.md`: commit as you go, push once when Kai says the session is wrapping up. Every push triggers a Netlify rebuild.
 
-When asked, it works: the HTTPS remote has a working credential helper, verified 2026-09-03 with a non-interactive push.
+It works from an agent shell: the HTTPS remote has a working credential helper, verified 2026-09-03 with a non-interactive push.
 
 ## Build artifacts
 
